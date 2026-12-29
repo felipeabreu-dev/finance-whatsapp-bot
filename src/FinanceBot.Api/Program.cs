@@ -1,3 +1,4 @@
+using FinanceBot.Api.Endpoints;
 using FinanceBot.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
@@ -9,6 +10,6 @@ builder.Services.AddDbContext<AppDbContext>(o =>
 
 var app = builder.Build();
 
-app.MapGet("/", () => "Hello World!");
+app.MapWahaWebhook();
 
 app.Run();
